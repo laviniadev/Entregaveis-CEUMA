@@ -1,0 +1,11 @@
+HSET cart:user:U001 P002 1
+HSET cart:user:U001 P001 2
+HGETALL cart:user:U001
+HINCRBY cart:user:U001 P001 1
+HGETALL cart:user:U001
+EXPIRE cart:user:U001 86400
+TTL cart:user:U001
+HDEL cart:user:U001 P002
+HGETALL cart:user:U001
+DEL cart:user:U001
+EXISTS cart:user:U001
