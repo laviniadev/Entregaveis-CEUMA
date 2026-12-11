@@ -1,0 +1,4 @@
+HSET carrinho:semana13:cliente:1 celular-1 1 camiseta-1 2
+EXPIRE carrinho:semana13:cliente:1 3600
+HGETALL carrinho:semana13:cliente:1
+TTL carrinho:semana13:cliente:1
